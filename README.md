@@ -8,7 +8,7 @@ Capture and analyze ICMP Echo Requests and Echo Replies using Wireshark.
 
 | Target | IP Address |
 |---|---|
-| Google | 192.178.177.138 |
+| Google | 142.251.106.100 |
 | Gateway | 10.0.2.1 |
 | Localhost | 127.0.0.1 |
 
@@ -25,7 +25,7 @@ Each capture contains exactly 4 ICMP Echo Requests and 4 ICMP Echo Replies.
 ## Observations
 
 - **Fastest response:** Localhost – 0.086 ms average.
-- **Slowest response:** Google – 62.241 ms average.
+- **Slowest response:** Google – 67.428 ms average.
 - **Gateway response:** 0.647 ms average.
 - **Packet loss:** 0% for all three targets.
 - **Failed target:** None.
